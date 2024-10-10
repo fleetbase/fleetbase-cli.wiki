@@ -1,1 +1,1 @@
-Welcome to the fleetbase-cli wiki!
+1. [v0.0.3 Commands](https://github.com/fleetbase/fleetbase-cli/wiki/v0.0.3-Commands)
